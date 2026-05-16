@@ -5,15 +5,12 @@
 ## Intro - Hook
 
 - Started working on engine 2 years ago, C++, Vulkan
-- Making an engine is hard. Vulkan is hard. (not really)
 - Started small with Triangle, then Cube, then something complex, anim system
 - First i made it in blender, then animated it, exported via gltf, and then hand
   wrote an entire animation system myself, from this one chapter from this book!
 - Deviating away from tutorials - fighting my own code
-- When I made my decision to write an engine, i was eager to write everything
-  slowed down progress.
-- Researched about graphics apis, debated on OGL and Vulkan, chose Vulkan. (very
-  happy about this decision)
+- But the biggest mistake I made wasn’t graphics programming. It was completely
+  half-assing my project structure and build system.
 - When it was cmake time, i was in a hurry and half assed the setup. I needed to
   spend time on GOOD PROJECT STRUCTURE and a GOOD BUILD SYSTEM design.
 - I SHOULD'VE learned cmake properly. Takes a week. (1hr per day)
