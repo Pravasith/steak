@@ -4,30 +4,97 @@
 
 ## Intro - Hook
 
-- Started working on engine 2 years ago, C++, Vulkan
+- 40-50 seconds of me talking to the camera
+
+- Hey guys, about 2 years ago I decided to write my own game engine using C++
+  and Vulkan. At the time, I barely knew C++, so I started from the basics,
+  books, tutorials. Once i felt confident in my C++ skills, i started learning
+  vulkan, after struggling for a long time, i finally had my first triangle on
+  screen, then i made this cube, (i had to study a little bit of linear algebra
+  for that), then i started writing complex things like loading 3d models, and
+  rendering the scene (show scene demo) with some lights, i started getting into
+  the fun part of graphics programming! Then, as i started gaining more and more
+  experience writing systems, i wrote a complex animation system and now i'm
+  using my engine make a 3D sci-fi game! More on that later.
+
+- But by this point i had re-written my engine twice, and now, i'm rewriting it
+  for the 3rd time. Why am writing it all over again from scratch? You see, the
+  first time, i was learning how to do things, and i just made things work, the
+  2nd time, i rewrote pretty good systems, but i neglected CMake, the build
+  system. CMake is not separate from your engine architecture, it's not a
+  separate thing from your systems you write in your engine. It was bad project
+  structure. I rushed my CMake setup, I didn’t think properly about how the
+  engine should be split into systems, and eventually the codebase started
+  fighting me.
+
+- Hey guys, about 2 years ago i decided to write a custom game engine using C++
+  and Vulkan, at the time i didn't know anything about C++, so i studied. I
+  spent most of my free time just reading a C++ book (show bjarne's book cover
+  on one side of the screen, next to my face) and watching tutorials (show C++
+  youtube thumbnails) . Once i began to get the hang of it, i decided to start
+  learning vulkan. so i followed through the tutorials, and after a few months
+  of struggling to understand, i finally saw a triangle on screen! (show
+  triangle on one side), then i made this cube! (show cube video) Have you
+  noticed something? it rotates! to make it rotate, i had to go back to learn
+  some math, specifically linear algebra! (show 3b1b playlist), then i started
+  writing complex things like loading 3d models, and rendering the scene (show
+  scene demo) with some lights, i started getting into the fun part of graphics
+  programming! Then, as i started gaining more and more experience writing
+  systems, i wrote a complex animation system and now i'm using my engine make a
+  3D sci-fi game! More on that later, but in this whole journey, i had to
+  re-write my engine 2 times. And now i am in the middle of my 3rd rewrite. The
+  first time, i was just learning things, and i didn't care much about the
+  architecture, but the 2nd time i designed a good architecture, i took some
+  time to learn 'CMake' properly, the build system, as the engine grew in size
+  (show engine folders), i have a much better understanding of graphics, vulkan,
+  and the maths so i'm began re-writing it for the 3rd time. This time i took
+  the time to learn CMake, and i realised that having a good, clean base project
+  architecture in place let's you avoid lots of unnecessary wastage of time! So
+  if you've decided to write a game engine, the way you set up your initial
+  architecture matters a lot, and it's very heavily dependent on your cmake
+  setup, in this video, we're gonna do exactly that. We're gonna first talk
+  about the engine's lifecycle, what happens programatically when the engine
+  first starts to the moment it closes, and then we'll talk about what the
+  different types of programs are, and the crucial role cmake plays in the
+  initial architecture, and then we're gonna start writing a simple game engine
+  project, that you guys can use as a base to write your own custom engine!
+
+-
+
 - Started small with Triangle, then Cube, then something complex, anim system
+
 - First i made it in blender, then animated it, exported via gltf, and then hand
   wrote an entire animation system myself, from this one chapter from this book!
+
 - Deviating away from tutorials - fighting my own code
+
 - But the biggest mistake I made wasn’t graphics programming. It was completely
   half-assing my project structure and build system.
+
 - When it was cmake time, i was in a hurry and half assed the setup. I needed to
   spend time on GOOD PROJECT STRUCTURE and a GOOD BUILD SYSTEM design.
+
 - I SHOULD'VE learned cmake properly. Takes a week. (1hr per day)
+
 - To write a good engine, you should try to be a good systems designer. And your
   first task in your engine is a system design task. Design your architecture of
   the game, and going through the tutorials lets you understand gives you a very
   high skill in System design.
+
 - If you learn CMake correctly, you will learn a LOT about the practical C++
   ecosystem - Very useful early on - you should be able to add in any external
   thirdparty libraries or make your own little libraries or tools with ease.
+
 - Now, through out this tutorial, I'll speed run through a sample C++
   project/cmake setup that's exactly the same what i did for my game engine.
+
 - I'm also gonna do a basic system design that's very similar to my engine.
+
 - We will build a full compile toolchain set up - including cross compiling to
   another platform while on another platform, for example in this video i'm
   gonna show you how to do it for windows if you're working from a linux machine
   and build third party libraries to your project.
+
 - At the end if you follow along, you should be able to have a boilerplate code
   structure as a template to write your own game engine.
 
